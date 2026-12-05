@@ -5,7 +5,7 @@
   <!-- dynamic typing effect 动态打字效果：改为仓库内自托管 SVG，不再依赖第三方服务 -->
   <div>
     <a href="https://huzixia.github.io/">
-      <img src="images/typing.svg" width="435" height="64" alt="Typing SVG" />
+      <img src="images/typing.svg" width="435" height="40" alt="Typing SVG" />
     </a>
   </div>
 
