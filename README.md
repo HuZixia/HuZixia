@@ -40,9 +40,6 @@
 
 
 
-<details>
-<summary>📊 我的编码数据 · 每周自动更新（点开查看）</summary>
-
 <!--START_SECTION:waka-->
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-284%20hrs%2035%20mins-blue?style=flat)
 
@@ -147,8 +144,6 @@ Java                     1 repo              ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
  Last Updated on 05/12/2026 01:16:57 UTC
 <!--END_SECTION:waka-->
-
-</details>
 
 
 <!--
