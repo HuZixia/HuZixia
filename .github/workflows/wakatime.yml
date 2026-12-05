@@ -16,5 +16,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           # 时间线
           SHOW_LOC_CHART: "False"
-          SHOW_TOTAL_CODE_TIME : "False"
-          SHOW_PROFILE_VIEWS : "False"
+          SHOW_TOTAL_CODE_TIME: "False"
+          SHOW_PROFILE_VIEWS: "False"
+          # 进度条符号：2 = ⣿⣀（实心点阵 + 底部细线轨道）
+          # 默认的 1 = █░ 里，░ 在深色主题 12px 下会糊成一片灰白噪点，看起来像破图
+          SYMBOL_VERSION: "2"
